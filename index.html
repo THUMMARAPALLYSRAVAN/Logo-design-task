@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Institute of Digital Risk - IDR</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <span>IDR</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <ul id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#community">Community</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Advancing the Future of Digital Risk</h1>
+                <p>We train and deploy digital risk practitioners, combining academic collaboration with industry practice to solve tomorrow's challenges.</p>
+                <button class="cta-button" onclick="document.getElementById('contact').scrollIntoView();">Explore Programs</button>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <h2 class="section-title">About the Institute of Digital Risk</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>The Institute of Digital Risk (IDR) is an industry-led training and deployment institute focused on preparing the next generation of digital, cyber, and technology risk professionals. We operate at the intersection of academic insight and real-world application, partnering with leading UK universities to deliver cutting-edge education and practical deployment services.</p>
+                    <p>Our mission is to address the growing skills gap in digital risk management across regulated, high-consequence environments. We empower professionals to navigate complex technological challenges while maintaining resilience and security in an ever-evolving digital landscape.</p>
+                </div>
+                <div class="about-highlight">
+                    <h3>Our Approach</h3>
+                    <p><strong>Academic Excellence + Industry Practice:</strong> We blend theoretical rigor with hands-on experience, ensuring our professionals are equipped to lead in financial services, critical infrastructure, government, and beyond.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services / Service Pillars -->
+        <section class="services" id="services">
+            <div class="services-container">
+                <h2 class="section-title">Our Service Pillars</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">🎓</div>
+                        <h3>Academy</h3>
+                        <p>Comprehensive training programs, bootcamps, and certifications for students and early-career professionals. We develop the next generation of digital risk experts through structured learning and mentorship.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">⚡</div>
+                        <h3>Innovation & Incubation</h3>
+                        <p>Develop cutting-edge intellectual property, future risk models, and AI governance frameworks. We drive innovation in digital risk management through research and experimentation.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🛡️</div>
+                        <h3>Advisory Services</h3>
+                        <p>Help organizations implement industry frameworks like NIST, ISO 27001, and NIS2 Directive. Our advisors guide implementation and deployment of robust digital risk programs.</p>
+                    </div>
+                </div>
+
+                <!-- Pipeline Visualization -->
+                <div class="pipeline">
+                    <h3>Our Journey: Train → Hire → Innovate → Deploy</h3>
+                    <div class="pipeline-steps">
+                        <div class="step">
+                            <div class="step-circle">1</div>
+                            <p>Train</p>
+                        </div>
+                        <div class="step-arrow">→</div>
+                        <div class="step">
+                            <div class="step-circle">2</div>
+                            <p>Hire</p>
+                        </div>
+                        <div class="step-arrow">→</div>
+                        <div class="step">
+                            <div class="step-circle">3</div>
+                            <p>Innovate</p>
+                        </div>
+                        <div class="step-arrow">→</div>
+                        <div class="step">
+                            <div class="step-circle">4</div>
+                            <p>Deploy</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community Section -->
+        <section class="community" id="community">
+            <h2 class="section-title">Who We Serve</h2>
+            <div class="community-content">
+                <p><strong>Our Community:</strong> We serve a diverse ecosystem of professionals seeking to advance their expertise in digital and cyber risk management. From students beginning their careers to experienced practitioners looking to expand their skills, IDR provides pathways to excellence.</p>
+                <p>Our audience spans regulated industries including financial services, critical infrastructure protection, government agencies, healthcare, and technology companies—all sectors where digital risk management is critical to organizational success and societal resilience.</p>
+                <div class="community-tags">
+                    <span class="tag">Students</span>
+                    <span class="tag">Early-Career Professionals</span>
+                    <span class="tag">Financial Services</span>
+                    <span class="tag">Critical Infrastructure</span>
+                    <span class="tag">Government</span>
+                    <span class="tag">Technology Leaders</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="contact-container">
+                <h2>Register Your Interest</h2>
+                <form onsubmit="handleFormSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell us about your interest in IDR programs..."></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">Send</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Institute of Digital Risk. All rights reserved.</p>
+        <p>Advancing digital risk excellence through training, innovation, and deployment.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
